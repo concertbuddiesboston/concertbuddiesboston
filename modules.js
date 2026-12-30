@@ -311,10 +311,63 @@ MODULES.push({ // browse tabs: by date, by venue, on the map
     if (!names.length) add("p", this.venueMenu.el.querySelector(".menu"), "No venue matches that.");
   },
 
+  // The map tab. A real street map (Leaflet with muted CARTO tiles) when it can load;
+  // otherwise, or with ?map=schematic in the address, the hand-drawn schematic.
   mountMap(el) {
     const hoodLine = add("div", el, "", "hoodpick");
     this.hoodMenu = tickMenu(hoodLine, "Neighborhood", "Everywhere",
       h => set({ hoods: toggled(state.hoods, h), venues: new Set() }), () => set({ hoods: new Set(), venues: new Set() }));
+    const fig = add("figure", el, "", "map");
+    this.box = add("div", fig, "", "mapbox");
+    const legend = add("figcaption", fig);
+    add("span", legend, "Concert hall", "key hall");
+    add("span", legend, "Neighborhood stage", "key community");
+    this.legendText = add("span", legend);
+    this.offMap = add("p", el, "", "offmap");
+    this.mapOut = add("p", el, "", "mapsel");
+    const wantSchematic = new URLSearchParams(location.search).get("map") === "schematic";
+    if (window.L && !wantSchematic) this.mountReal(); else this.mountSchematic();
+  },
+
+  mountReal() {
+    this.mode = "real";
+    this.legendText.textContent = "Click a dot for its concerts, or a neighborhood name for everything there. Zoom with + and −, a pinch or a double-click; click the map once to zoom with your scroll wheel.";
+    const div = add("div", this.box, "", "realmap");
+    const m = this.leaf = L.map(div, { scrollWheelZoom: false, zoomSnap: 0.5 });
+    m.fitBounds([[MAP_BOUNDS[1], MAP_BOUNDS[2]], [MAP_BOUNDS[0], MAP_BOUNDS[3]]]);
+    this.home = m.getBounds();
+    m.on("focus", () => m.scrollWheelZoom.enable());
+    m.on("blur", () => m.scrollWheelZoom.disable());
+    // OpenStreetMap's own tiles: free with this credit line, meant for light use (see README).
+    const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(m);
+    // If the map pictures can't load (offline, blocked), fall back to the drawn map.
+    let loaded = false, errors = 0;
+    tiles.on("tileload", () => loaded = true);
+    tiles.on("tileerror", () => { if (!loaded && ++errors >= 4) this.fallBack(); });
+    setTimeout(() => loaded || this.fallBack(), 10000);
+    this.pins = L.layerGroup().addTo(m);
+    this.hoodMarks = Object.entries(HOODS).map(([name, at]) => {
+      const mk = L.marker(at, { icon: L.divIcon({ className: "hoodlabel", html: "<span>" + name + "</span>", iconSize: null }), keyboard: true, title: "Show " + name });
+      mk.on("click", () => set({ hoods: toggled(state.hoods, name), venues: new Set() }));
+      return [name, mk.addTo(m)];
+    });
+  },
+
+  fallBack() {
+    if (this.mode !== "real") return;
+    this.leaf.remove(); this.leaf = null;
+    this.box.replaceChildren();
+    this.mountSchematic();
+    this.updateMap();
+  },
+
+  mountSchematic() {
+    this.mode = "schematic";
+    this.legendText.textContent = "Click a dot for its concerts, or a neighborhood name for everything there. Zoom with + and −, a pinch, or a double-click; drag to move around. Schematic, not for navigation.";
+    const box = this.box;
     const W = 640, H = 540, [n, s, w, e] = MAP_BOUNDS;
     this.proj = ([lat, lon]) => [(lon - w) / (e - w) * W, (n - lat) / (n - s) * H];
     const NS = "http://www.w3.org/2000/svg";
@@ -323,8 +376,7 @@ MODULES.push({ // browse tabs: by date, by venue, on the map
       Object.entries(attrs || {}).forEach(([k, v]) => x.setAttribute(k, v));
       parent.append(x); return x;
     };
-    const fig = add("figure", el, "", "map");
-    const map = svg("svg", fig, { viewBox: `0 0 ${W} ${H}`, role: "group", "aria-label": "Schematic map of venues" });
+    const map = svg("svg", box, { viewBox: `0 0 ${W} ${H}`, role: "group", "aria-label": "Schematic map of venues", class: "schematic" });
     const path = pts => pts.map((p, i) => (i ? "L" : "M") + this.proj(p).map(v => v.toFixed(1)).join(",")).join("");
     WATER.forEach(pts => svg("path", map, { d: path(pts) + "Z", class: "water" }));
     svg("path", map, { d: path(RIVER), class: "river" });
@@ -355,7 +407,7 @@ MODULES.push({ // browse tabs: by date, by venue, on the map
       const r = map.getBoundingClientRect(), v = this.view;
       return [v.x + (ev.clientX - r.left) / r.width * v.w, v.y + (ev.clientY - r.top) / r.height * v.h];
     };
-    const ctl = add("div", fig, "", "mapctl");
+    const ctl = add("div", box, "", "mapctl");
     add("button", ctl, "+").onclick = () => zoomAt(1 / 1.6, ...center());
     add("button", ctl, "−").onclick = () => zoomAt(1.6, ...center());
     add("button", ctl, "Reset").onclick = () => { this.view = { x: 0, y: 0, w: W, h: H }; this.updateMap(); };
@@ -381,25 +433,17 @@ MODULES.push({ // browse tabs: by date, by venue, on the map
     addEventListener("pointerup", () => drag = null);
     map.addEventListener("click", ev => { if (moved) { ev.stopPropagation(); moved = false; } }, true);
 
-    const legend = add("figcaption", fig);
-    add("span", legend, "Concert hall", "key hall");
-    add("span", legend, "Neighborhood stage", "key community");
-    add("span", legend, "Click a dot for its concerts, or a neighborhood name for everything there. Zoom with + and −, a pinch, or a double-click; drag to move around. Schematic, not for navigation.");
-    this.offMap = add("p", el, "", "offmap");
-    this.mapOut = add("p", el, "", "mapsel");
   },
-  updateMap() {
+
+  drawSchematic(counts) {
     const v0 = this.view, k = v0.w / this.W; // k < 1 when zoomed in
     this.map.setAttribute("viewBox", [v0.x, v0.y, v0.w, v0.h].map(n => n.toFixed(1)).join(" "));
     this.map.classList.toggle("zoomed", k < 1);
     this.hoodLabels.forEach(([, t]) => t.style.fontSize = 13 * k + "px");
-    const counts = {};
-    EVENTS.filter(e => upcoming(e) && refined(e)).forEach(e => counts[e.venue] = (counts[e.venue] || 0) + 1);
     this.pinLayer.replaceChildren();
-    const off = [];
     Object.entries(counts).sort((a, b) => b[1] - a[1]).forEach(([name, c]) => {
       const v = VENUES[name] || {};
-      if (!v.at || !inBounds(v.at)) { off.push([name, c]); return; }
+      if (!v.at || !inBounds(v.at)) return;
       const [x, y] = this.proj(v.at);
       const g = this.svg("g", this.pinLayer, { tabindex: 0, role: "button", class: "pin" + (v.community ? " community" : "") + (state.venues.has(name) ? " on" : ""), "aria-label": name + ", " + c + " upcoming" });
       this.svg("circle", g, { cx: x, cy: y, r: (5 + 2.2 * Math.sqrt(c)) * k });
@@ -414,6 +458,34 @@ MODULES.push({ // browse tabs: by date, by venue, on the map
       g.onclick = go; g.onkeydown = ev => (ev.key === "Enter" || ev.key === " ") && (ev.preventDefault(), go());
     });
     this.hoodLabels.forEach(([n, t]) => t.classList.toggle("on", state.hoods.has(n)));
+  },
+
+  drawReal(counts) {
+    const css = getComputedStyle(document.documentElement), color = k => css.getPropertyValue("--" + k).trim();
+    this.pins.clearLayers();
+    Object.entries(counts).sort((a, b) => b[1] - a[1]).forEach(([name, c]) => {
+      const v = VENUES[name] || {};
+      if (!v.at) return;
+      const on = state.venues.has(name);
+      const dot = L.circleMarker(v.at, {
+        radius: 5 + 2.2 * Math.sqrt(c), weight: on ? 3 : 1.5, color: on ? color("ink") : "#ffffff",
+        fillColor: v.community ? color("brass") : color("red"), fillOpacity: on ? 1 : 0.85
+      });
+      dot.bindTooltip("<strong>" + name + "</strong> (" + c + ")" + (v.t ? "<br>T: " + v.t : ""), { direction: "top", offset: [0, -4], permanent: on });
+      dot.on("click", () => set({ venues: toggled(state.venues, name), hoods: new Set() }));
+      this.pins.addLayer(dot);
+    });
+    this.hoodMarks.forEach(([n, mk]) => mk.getElement()?.classList.toggle("on", state.hoods.has(n)));
+    if (state.view === "map") setTimeout(() => this.leaf && this.leaf.invalidateSize()); // the tab may have just been shown
+  },
+
+  updateMap() {
+    const counts = {};
+    EVENTS.filter(e => upcoming(e) && refined(e)).forEach(e => counts[e.venue] = (counts[e.venue] || 0) + 1);
+    // "Beyond the map": venues outside the map's starting view (or with no position).
+    const visible = at => this.mode === "real" ? this.home.contains(at) : inBounds(at);
+    const off = Object.entries(counts).filter(([name]) => { const v = VENUES[name] || {}; return !v.at || !visible(v.at); });
+    if (this.mode === "real") this.drawReal(counts); else this.drawSchematic(counts);
     const live = EVENTS.filter(e => upcoming(e) && refined(e));
     const others = [...new Set(live.map(e => venueOf(e).hood))].filter(h => !HOOD_ORDER.includes(h)).sort();
     this.hoodMenu.render([...HOOD_ORDER, ...others].map(h => [h, h + " (" + live.filter(e => inHood(e, h)).length + ")"])
