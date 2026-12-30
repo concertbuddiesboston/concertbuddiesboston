@@ -150,7 +150,7 @@ MODULES.push({ // this week I'd go to…: a playbill of the editor's picks (THIS
       const b = add("button", li, state.saved.has(e.id) ? "Erase pencil" : "Pencil in");
       b.onclick = () => { state.saved.has(e.id) ? state.saved.delete(e.id) : state.saved.add(e.id); set({}); };
     });
-    add("p", this.el, "A few personal picks, not everything that’s on. Browse the full listing to see the rest.", "pb-note");
+    add("p", this.el, "A few personal recommendations for the week. Browse the full listing to see the rest.", "pb-note");
   }
 });
 
@@ -201,7 +201,7 @@ MODULES.push({ // spin: standalone, never touched by the browse tabs or filters 
     el.className = "spin";
     document.getElementById("front-spin").append(el);
     el = fold(el, null, "Can’t decide? Spin me a concert"); // open on every visit
-    add("p", el, "Picks from every upcoming concert, whatever you’ve chosen below.", "hint");
+    add("p", el, "Picks from every upcoming concert, filtered by whatever you’ve chosen below.", "hint");
     const wheel = add("div", el, "", "wheel");
     this.want = new Set();
     const wants = add("div", el, "", "spin-opts");
