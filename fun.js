@@ -32,3 +32,13 @@ if (FUN_POINTER) {
     n.addEventListener("animationend", () => n.remove());
   });
 }
+// Count clicks on links to other sites (ticket and event pages)
+document.addEventListener("click", e => {
+  const a = e.target.closest("a[href^='http']");
+  if (a && window.goatcounter && goatcounter.count)
+    goatcounter.count({
+      path: "out: " + a.hostname + a.pathname,
+      title: a.textContent.trim().slice(0, 80),
+      event: true
+    });
+});
