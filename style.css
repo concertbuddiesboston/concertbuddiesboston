@@ -46,7 +46,7 @@ select{font:inherit;background:var(--card);color:var(--ink);border:1px solid var
 .venue-list li{break-inside:avoid}.venue-list button{width:100%;text-align:left;margin:0 0 .3rem;font-size:.9rem}
 .venue-list button span{color:var(--soft)}.venue-list button[aria-pressed=true] span{color:inherit}
 /* map */
-.map{margin:0}.map svg{width:100%;height:auto;background:var(--card);border:1px solid var(--ink)}
+.map{margin:0}.map svg.schematic{width:100%;height:auto;background:var(--card);border:1px solid var(--ink)}
 .map .water{fill:color-mix(in srgb,var(--soft) 28%,var(--card));stroke:none}
 .map .river{fill:none;stroke:color-mix(in srgb,var(--soft) 28%,var(--card));stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
 .map .hood{font:italic 13px var(--body-font,Georgia,serif);fill:var(--soft);cursor:pointer;letter-spacing:.04em}
@@ -116,7 +116,7 @@ article time{font-size:1.05rem;font-weight:700}
 .filterbar input[type=search]{flex:1 1 14rem;margin:0}
 .filterbar button{margin:0}
 .hoodpick{display:block;margin:0 0 .6rem}
-.map svg{max-height:62vh;display:block;margin:auto}
+.map svg.schematic{max-height:62vh;display:block;margin:auto}
 
 /* tick-box dropdowns */
 .ticks{position:relative;display:inline-block}
@@ -166,8 +166,8 @@ html{font-size:18px}
 .map{position:relative}
 .mapctl{position:absolute;top:.5rem;right:.5rem;display:flex;flex-direction:column;gap:.25rem}
 .mapctl button{margin:0;background:var(--card);min-width:2.2rem;font-size:1rem;padding:.15rem .4rem}
-.map svg.zoomed{cursor:grab}.map svg.zoomed:active{cursor:grabbing}
-.map svg{touch-action:pan-y}
+.map svg.schematic.zoomed{cursor:grab}.map svg.schematic.zoomed:active{cursor:grabbing}
+.map svg.schematic{touch-action:pan-y}
 .pinlabel.small{font-weight:400}
 /* notebook: darker, larger writing on softer rules */
 .notebook{color:#111;background:linear-gradient(90deg,transparent 1.6rem,color-mix(in srgb,var(--red) 45%,transparent) 1.6rem,color-mix(in srgb,var(--red) 45%,transparent) calc(1.6rem + 1px),transparent calc(1.6rem + 1px)),
@@ -226,3 +226,15 @@ html{font-size:18px}
 .deals-box{margin-top:2rem;border-top:1px solid var(--ink);padding-top:.6rem}
 .deals-box .fold summary h2{font-size:1.3rem}
 .fold summary .hint{margin:.2rem 0 0;cursor:pointer}
+
+/* the real street map */
+.mapbox{position:relative}
+.realmap{height:min(62vh,34rem);border:1px solid var(--ink);background:var(--card);z-index:0}
+.realmap .leaflet-tile-pane{filter:grayscale(.65) sepia(.3) brightness(1.06) contrast(.88)}
+.realmap .leaflet-control-attribution{font-size:.65rem;background:color-mix(in srgb,var(--card) 85%,transparent)}
+.realmap .leaflet-control-zoom a{color:var(--ink);background:var(--card);font-family:inherit}
+.realmap .leaflet-tooltip{font-family:var(--body-font,Georgia,serif);font-size:.85rem;color:var(--ink);background:var(--card);border-color:var(--ink)}
+.hoodlabel{background:none;border:0}
+.hoodlabel span{display:inline-block;transform:translate(-50%,-50%);font:italic 600 .95rem var(--body-font,Georgia,serif);color:var(--ink);white-space:nowrap;
+  text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;cursor:pointer;opacity:.8}
+.hoodlabel:hover span,.hoodlabel.on span{opacity:1;color:var(--red);text-decoration:underline}
