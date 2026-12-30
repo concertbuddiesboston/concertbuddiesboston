@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concert Buddies Boston</title>
+<script src="fonts.js"></script>
+<script src="colors.js"></script>
+<script>
+  // ?font=<key> or ?colors=<key> tries another choice from fonts.js or colors.js on this page.
+  const look = new URLSearchParams(location.search);
+  applyFont(look.get("font") || DEFAULT_FONT);
+  applyColors(look.get("colors") || DEFAULT_COLORS);
+  // Page layout: "front" = spinner and playbill side by side at the top;
+  // "banner" = playbill as a full-width banner, spinner below it. Try one with ?layout=<key>.
+  const DEFAULT_LAYOUT = "banner";
+  document.documentElement.dataset.layout = look.get("layout") || DEFAULT_LAYOUT;
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Concert Buddies Boston</h1>
+    <p class="tagline"><strong>The Concert Dial:</strong> your concert buddy for Boston. Music and dance, winter and spring 2027, with picks just for you.</p>
+  </header>
+  <section class="front" aria-label="Picks and the spinner">
+    <div id="front-spin"></div>
+    <div id="front-picks"></div>
+  </section>
+  <div id="modules"></div>
+  <footer>Concert Buddies Boston · The Concert Dial · winter and spring 2027</footer>
+</main>
+<div id="drawer" class="drawer" aria-label="My notebook"></div>
+<script src="core.js"></script>
+<script src="venues.js"></script>
+<script src="events.js"></script>
+<script src="deals.js"></script>
+<script src="curation.js"></script>
+<script src="modules.js"></script>
+<script src="fun.js"></script>
+<script>start();</script>
+</body>
+</html>

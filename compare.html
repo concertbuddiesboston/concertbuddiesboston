@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Layout comparison · Concert Buddies Boston</title>
+<style>
+  body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#ddd;color:#222}
+  p{margin:.6rem 1rem}
+  .pair{display:flex;gap:16px;padding:0 16px 16px}
+  .pane{flex:1;min-width:0}
+  .pane h2{font-size:1rem;margin:.4rem 0}
+  .frame{overflow:hidden;background:#fff;border:1px solid #999}
+  iframe{border:0;transform-origin:0 0;display:block}
+</style>
+</head>
+<body>
+<p>Both layouts at a desktop width of 1280px, shrunk to fit. Scroll inside each one. To pick, set <code>DEFAULT_LAYOUT</code> in <code>index.html</code>.</p>
+<div class="pair">
+  <div class="pane"><h2>Option 3: front page (spinner and playbill side by side) · <a href="index.html?layout=front" target="_blank">open full size</a></h2><div class="frame"><iframe src="index.html?layout=front" title="Front page layout"></iframe></div></div>
+  <div class="pane"><h2>Option 2: playbill banner, spinner below · <a href="index.html?layout=banner" target="_blank">open full size</a></h2><div class="frame"><iframe src="index.html?layout=banner" title="Banner layout"></iframe></div></div>
+</div>
+<script>
+  // Render each page at 1280px wide, then scale it down to fit its half of the screen.
+  const fit = () => document.querySelectorAll(".frame").forEach(f => {
+    const k = f.clientWidth / 1280, h = innerHeight - 110;
+    const i = f.querySelector("iframe");
+    Object.assign(i.style, { width: "1280px", height: h / k + "px", transform: `scale(${k})` });
+    f.style.height = h + "px";
+  });
+  addEventListener("resize", fit); fit();
+</script>
+</body>
+</html>
