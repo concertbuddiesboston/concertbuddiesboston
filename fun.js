@@ -32,13 +32,45 @@ if (FUN_POINTER) {
     n.addEventListener("animationend", () => n.remove());
   });
 }
-// Count clicks on links to other sites (ticket and event pages)
-document.addEventListener("click", e => {
-  const a = e.target.closest("a[href^='http']");
-  if (a && window.goatcounter && goatcounter.count)
-    goatcounter.count({
-      path: "out: " + a.hostname + a.pathname,
-      title: a.textContent.trim().slice(0, 80),
-      event: true
-    });
-});
+// Count clicks on links to other sites (ticket and event pages) with GoatCounter (no cookies, no personal data).
+// Counts: page visits, clicks to other sites (ticket pages, Instagram, the form),
+// presses of Spin, and Pencil in / Erase pencil, each with the concert's title.
+
+const GOATCOUNTER_CODE = "concertbuds";
+
+{
+  const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
+
+  if (!local) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count";
+    document.head.append(s);
+  }
+
+  const send = (path, title) => {
+    if (local) return console.log("[track]", path, "|", title);
+    if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true });
+  };
+
+  const titleNear = el => { // the concert a button or link belongs to
+    const box = el.closest("article, li");
+    const h = box && box.querySelector("h3, .pb-title");
+    return h ? h.textContent.trim().slice(0, 80) : "";
+  };
+
+  // Capture phase, so this runs before the button redraws the page.
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[href^='http']");
+    if (a) return send("out: " + a.hostname + a.pathname, a.textContent.trim().slice(0, 80) || titleNear(a));
+
+    const b = e.target.closest("button");
+    if (!b) return;
+    const label = b.textContent.trim();
+    if (b.classList.contains("spin-go")) send("spin", label);
+    else if (label === "Pencil in") send("pencil-in", titleNear(b));
+    else if (label === "Erase pencil") send("erase-pencil", titleNear(b));
+    else if (b.classList.contains("nb-erase")) send("erase-pencil", (b.ariaLabel || "").replace(/^Erase /, ""));
+  }, true);
+}
