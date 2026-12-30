@@ -190,7 +190,7 @@ presenter("GBH", "https://www.wgbh.org/events", [
 
 presenter("ICA Boston", "https://www.icaboston.org/calendar/live", [
 ["02-26 02-27","8:00","MAJOR","Ogemdi Ude","ICA Boston","dance","","https://www.icaboston.org/events/ogemdi-ude-major/"],
-["03-26","8:00","Yasuaki Shimizu, saxophone", "ICA Boston","jazz","From $35","https://www.icaboston.org/events/yasuaki-shimizu/"],
+["03-26","8:00","Yasuaki Shimizu, saxophone", "Yasuaki Shimizu", "ICA Boston","jazz","From $35","https://www.icaboston.org/events/yasuaki-shimizu/"],
 ["04-09 04-10","8:00","sweat variant—Okwui Okpokwasili and Peter Born: adaku, part 2: she shivers with it","Okwui Okpokwasili and Peter Born","ICA Boston","dance","","https://www.icaboston.org/events/sweat-variant-okwui-okpokwasili-and-peter-born-adaku-part-2/"]
 ]);
 
@@ -405,8 +405,8 @@ presenter("Global Arts Live", "https://www.globalartslive.org/events/list-events
 ["04-25","7:00","Georgian folk song trio","Trio Mandili","Takeda Theater at The Platform, Cambridge","pop","From $42","https://www.globalartslive.org/content/event_page/10539"],
 ["05-02","3:00","South African youth choir","Ndlovu Youth Choir","Berklee Performance Center","voice","From $34","https://www.globalartslive.org/content/event_page/10540"],
 ["05-13 05-14 05-15","Thu 8:00, Fri 8:00, Sat 2:00 and 8:00","Evolution: step dance","Step Afrika!","Takeda Theater at The Platform, Cambridge","dance","From $42","https://www.globalartslive.org/content/event_page/10541"],
-["05-14","8:00","Zafarán (Carmen Marsico)","Tempo Stage at The Platform, Cambridge","pop","From $34","https://www.globalartslive.org/content/event_page/10542"],
-["05-21","8:00","Resistance Swing: Lizzy and The Triggermen","Crystal Ballroom, Somerville","jazz","From $34","https://www.globalartslive.org/content/event_page/10563"],
+["05-14","8:00","Zafarán (Carmen Marsico)","Sounds and stories of the Mediterranean", "Tempo Stage at The Platform, Cambridge","pop","From $34","https://www.globalartslive.org/content/event_page/10542"],
+["05-21","8:00","Resistance Swing", "Lizzy and The Triggermen", "Crystal Ballroom, Somerville","jazz","From $34","https://www.globalartslive.org/content/event_page/10563"],
 ["05-22","8:00","Debashish and Suryadipta Bhattacharya","Hindustani slide guitar","Takeda Theater at The Platform, Cambridge","pop","From $31","https://www.globalartslive.org/content/event_page/10543"],
 ["06-24","7:30","Sullivan Fortner Trio","Jazz piano trio","Takeda Theater at The Platform, Cambridge","jazz","From $42","https://www.globalartslive.org/content/event_page/10544"]
 ]);
