@@ -24,4 +24,5 @@ const DEALS = [
 ["King’s Chapel","Sunday concerts are $15 for students and seniors in advance ($20 at the door), and children 8–17 get in free. Tuesday recitals ask a $5 suggested donation.","https://www.kings-chapel.org/music/concert-series"],
 // blo.org could not be read automatically; this comes from older BLO pages. Check before relying on it.
 ["Boston Lyric Opera","$25 advance student tickets (two per opera), $20 student rush 90 minutes before, and $10 tickets for EBT (code BLOEBT) and WIC (code BLOWIC) cardholders. From older pages, so check before you go.","https://blo.org/discounts/"]
+["Global Arts Live","Half price for EBT, WIC and ConnectorCare cardholders with code CCP (up to 6 tickets per concert, at least 2 business days ahead). Buy 4, 6 or 8 concerts to save 10, 15 or 20%, and the free Global Rush text list sends last-minute discounts. No student or senior discount is listed.","https://www.globalartslive.org/content/discounts"],
 ];
