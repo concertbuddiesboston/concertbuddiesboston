@@ -51,8 +51,10 @@ const VENUES = {
   "Thomas Tull Concert Hall, MIT, Cambridge": { at: [42.3589, -71.0950], hood: "Cambridge", t: "Kendall/MIT (Red), 12 min walk" },
   "Multicultural Arts Center, Cambridge": { at: [42.3684, -71.0789], hood: "Cambridge", t: "Lechmere (Green)", community: true },
   "The Foundry, Cambridge": { at: [42.3671, -71.0820], hood: "Cambridge", t: "Lechmere (Green)", community: true },
-  "Tempo Stage at The Platform, Cambridge": { at: [42.3640, -71.0880], hood: "Cambridge" }, // position unverified
+  "Tempo Stage at The Platform, Cambridge": { at: [42.3634, -71.0822], hood: "Cambridge", t: "Kendall/MIT (Red), 8 min walk" },
+  "Takeda Theater at The Platform, Cambridge": { at: [42.3634, -71.0822], hood: "Cambridge", t: "Kendall/MIT (Red), 8 min walk" },
   "Crystal Ballroom, Somerville": { at: [42.3966, -71.1225], hood: "Somerville", t: "Davis (Red)" },
+  "Somerville Theatre, Somerville": { at: [42.3966, -71.1226], hood: "Somerville", t: "Davis (Red)" },
 
   // Roxbury, Dorchester, Jamaica Plain
   "Roxbury Branch Library": { at: [42.3290, -71.0840], hood: "Roxbury", t: "Nubian (Silver)", community: true },
