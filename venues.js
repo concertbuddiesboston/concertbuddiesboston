@@ -6,6 +6,15 @@
 //              these appear in the right-hand "On neighborhood stages" column
 // Positions are approximate and only for the schematic map. Check before you rely on a T stop.
 const VENUES = {
+  // Added Dec 31, 2026 
+  "First Lutheran Church of Boston": { at: [42.3539, -71.0740], hood: "Back Bay", t: "Arlington (Green), 5 min walk" },
+  "Friends Meeting House, Cambridge": { at: [42.3760, -71.1274], hood: "Cambridge", t: "Harvard (Red), 10 min walk" },
+  "St. Paul’s Church, Brookline": { at: [42.3374, -71.1182], hood: "Brookline", t: "Brookline Village (Green D), 5 min walk" },
+  "300 Hammond Pond Parkway Auditorium, Chestnut Hill": { at: [42.3185, -71.1715], hood: "Brookline" },
+  "War Memorial Hall, Newton City Hall": { at: [42.3374, -71.2089], hood: "Beyond Boston" },
+  "Second Church in Newton": { at: [42.3473, -71.2261], hood: "Beyond Boston" },
+  "First Baptist Church, Newton Centre": { at: [42.3301, -71.1963], hood: "Beyond Boston", t: "Newton Centre (Green D), 5 min walk" },
+  
   // Fenway and the Symphony area
   "Symphony Hall": { at: [42.3429, -71.0857], hood: "Fenway", t: "Symphony (Green E), Mass Ave (Orange)" },
   "Jordan Hall": { at: [42.3405, -71.0868], hood: "Fenway", t: "Symphony (Green E), Mass Ave (Orange)" },
