@@ -3,9 +3,7 @@
 // "Why go" notes: [words found in the title or performers, note]. First match wins.
 const WHY = [
   ["Tchaikovsky 1", "His first symphony and his last: a whole life in one night."],
-  ["Tchaikovsky 3", "The rarely played Third next to the fate-driven Fourth."],
-  ["Tchaikovsky 2", "Folk tunes, then the Fifth’s march from dark to light."],
-  ["Queen of Spades", "A gambler, a countess and a card secret, sung in Symphony Hall."],
+  ["Queen of Spades", "A gambler, a countess, and a card secret, sung in Symphony Hall :)"],
   ["Beethoven violin sonatas", "All ten in two evenings, and free."],
   ["Kiss and Tell", "Be in the room for a world premiere."],
   ["Uchida", "Her first Boston solo recital in a generation."],
@@ -16,7 +14,7 @@ const WHY = [
   ["Ólafsson", "A fan favorite! He'll be playing works by Glass, Rameau, and Debussy."],
   ["Postcards", "Amy Beach’s big quintet and a New England premiere."],
   ["Sunday cantata", "Hear Bach cantatas within a liturgical service as intended."],
-  ["Breathe with Bach", "Solo Bach among the library stacks; a good first concert."],
+  ["Breathe with Bach", "Bach among the library stacks; a good first concert!"],
   ["Community chamber", "BSO players up close in a neighborhood room, free, about an hour."],
   ["Tuesday lunchtime", "A half-hour downtown on your lunch break."],
   ["organ recital", "Free, at lunchtime, under Harvard’s big organ."],
