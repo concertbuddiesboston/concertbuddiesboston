@@ -598,7 +598,7 @@ MODULES.push({ // where the listings come from (one line per presenter() block i
   mount(el) {
     el.className = "deals-box";
     el = fold(el, "presentersFold", "Straight from the presenters", false,
-      "Every listing is copied from the presenter’s or artist’s own site. Check there before you go.");
+      "Every listing is curated directly from the presenter’s or artist’s own site. Check there before you go.");
     const list = add("ul", el, "", "sources");
     PRESENTERS.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach(({ name, site }) => {
       const a = add("a", add("li", list), name);
