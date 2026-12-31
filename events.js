@@ -410,3 +410,91 @@ presenter("Global Arts Live", "https://www.globalartslive.org/events/list-events
 ["05-22","8:00","Debashish and Suryadipta Bhattacharya","Hindustani slide guitar","Takeda Theater at The Platform, Cambridge","pop","From $31","https://www.globalartslive.org/content/event_page/10543"],
 ["06-24","7:30","Sullivan Fortner Trio","Jazz piano trio","Takeda Theater at The Platform, Cambridge","jazz","From $42","https://www.globalartslive.org/content/event_page/10544"]
 ]);
+
+presenter("Pro Arte Chamber Orchestra of Boston", "https://www.proarte.org/concerts", [
+["01-17","3:00","A Peace-Loving Bull: Revueltas, Brahms, and Ferdinand the Bull with Bizet’s Carmen","Pro Arte Chamber Orchestra, Gisèle Ben-Dor (conductor), Valerie Bai (violin), Sofia Hernandez-Williams (cello), Carey Goldberg (narrator)","War Memorial Hall, Newton City Hall","orchestra","$35–$65, students $15","https://www.proarte.org/concerts/a-peace-loving-bull"],
+["01-31","3:00","The French Connection: wind chamber music by Ibert, Arrieu and Françaix","Pro Arte wind principals","The Allen Center, Newton","chamber","$35, students $15","https://www.proarte.org/concerts/the-french-connection-2027"],
+["03-07","3:00","Equinox: Haydn quartet and Brahms’s Clarinet Quintet","Pro Arte players, Kai-Yun Lu (clarinet)","The Allen Center, Newton","chamber","$35, students $15","https://www.proarte.org/concerts/equinox"],
+["04-04","3:00","A Peace of Spring: Vivaldi and Piazzolla’s Spring, Frazin’s Peace Cantata, Tchaikovsky","Pro Arte Chamber Orchestra, Mischa Santora (conductor), Krista River (mezzo-soprano), Aaron Engebreth (baritone)","Second Church in Newton","orchestra","$35–$65, students $15","https://www.proarte.org/concerts/a-peace-of-spring"],
+["05-23","3:00","The Romantic Oboe: Britten, Elgar, Dohnányi","Pro Arte players, Jennifer Slowik (oboe)","The Allen Center, Newton","chamber","$35, students $15","https://www.proarte.org/concerts/the-romantic-oboe"],
+["06-06","3:00","Tea and Trumpets: Langer trumpet concerto premiere, Farrenc’s Symphony No. 2","Pro Arte Chamber Orchestra, Conner Gray Covington (conductor), Benjamin Wright (trumpet)","First Baptist Church, Newton Centre","orchestra","$35–$65, students $15","https://www.proarte.org/concerts/tea-and-trumpets"],
+["06-13","3:00","String quartet salon","Conifer Quartet (Pro Arte string principals)","The Allen Center, Newton","chamber","$35, students $15","https://www.proarte.org/concerts/conifer-quartet-2027"],
+]);
+
+presenter("Boston Early Music Festival", "https://bemf.org/concert-season/", [
+["02-19","7:30","Earth and Heaven: music of Bach, Biber and Buxtehude","Ruckus","First Church Cambridge","early","","https://bemf.org/concert-season/ruckus/"],
+["02-28","4:00","Echoes from St. Hildegard and Las Huelgas","Trio Mediæval","First Church Cambridge","early","","https://bemf.org/concert-season/trio-mediaeval/"],
+["04-25","4:00","Lamentation and Celebration: Renaissance songs turned sacred","The Royal Wind Music","First Church Cambridge","early","","https://bemf.org/concert-season/royal-wind-music/"],
+["06-06 06-09 06-11 06-13","Sun 3:30, Wed 7:00, Fri 7:00","Festival opera: Telemann’s Emma und Eginhard","Boston Early Music Festival, Paul O’Dette and Stephen Stubbs (musical directors)","Emerson Cutler Majestic Theatre","early","$30–$250","https://bemf.org/2027-festival/festival-operas/centerpiece-opera/"],
+["06-07","5:00","At the Town Square: music of Renaissance Germany","Piffaro","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DaqobMAB"],
+["06-07","8:00","Bach’s Coffeehouse: Vivaldi, Telemann, Handel and Bach","Tafelmusik Baroque Orchestra, Rachel Podger (director)","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DaqyHMAR"],
+["06-07","10:30 pm","The Poet Sings: songs for the great basses of Purcell’s London","Douglas Ray Williams (bass-baritone), BEMF Chamber Ensemble","Jordan Hall","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DarEPMAZ"],
+["06-08","5:00","Enigma Fortuna: the music of Antonio Zacara da Teramo","La Fonte Musica, Michele Pasotti (director)","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DarRJMAZ"],
+["06-08","8:00","Tender and Noble Simplicity: Telemann’s Sicilian cantatas","Ensemble Polyharmonique and Wrocław Baroque Orchestra, Alexander Schneider (director)","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DarUXMAZ"],
+["06-08","10:30 pm","Handel’s organ concertos","BEMF Chamber Ensemble, Francesco Corti (organ), Jesse Irons (concertmaster)","First Lutheran Church of Boston","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DarZNMAZ"],
+["06-09","5:00","L’homme armé: dragons, princes and warriors","Stile Antico","Emmanuel Church","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DavhpMAB"],
+["06-09","8:00","St. George and the Goddess: from Dido to Oriana","The Gesualdo Six, Owain Park (director)","Emmanuel Church","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DavmfMAB"],
+["06-09","10:30 pm","Tutta Sola: solo violin","Rachel Podger (violin)","Emmanuel Church","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Davt7MAB"],
+["06-10","9:00 am","Organ Mini-Festival, part one","Katelyn Emerson (organ)","First Lutheran Church of Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db3dlMAB"],
+["06-10","11:30 am","Organ Mini-Festival, part two","Jonathan William Moyer (organ)","First Lutheran Church of Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db3fNMAR"],
+["06-10","2:00","Organ Mini-Festival, part three","Nathan Laube (organ)","First Lutheran Church of Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db3gzMAB"],
+["06-10","5:00","Generations: Bach to Bach","Il Pomo d’Oro, Pablo Sosa (flute), Francesco Corti (harpsichord)","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DavujMAB"],
+["06-10","8:00","Rameau: The Art of Dance","BEMF Orchestra and Tafelmusik Baroque Orchestra, Robert Mealy (director), Caroline Copeland and Julian Donahue (dancers)","Jordan Hall","early","$25–$70","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DavwLMAR"],
+["06-10","10:30 pm","Tormento Seicento: love and torment in the Italian Baroque","Opera Prima, Amanda Forsythe (soprano), Cristiano Contadin (director)","Jordan Hall","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000DavxxMAB"],
+["06-11","9:00 am","Keyboard Mini-Festival: clavichord","Tatjana Vorobjova (clavichord)","First Church in Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db37VMAR"],
+["06-11","11:30 am","Keyboard Mini-Festival: fortepiano","Yi-Heng Yang (fortepiano)","First Lutheran Church of Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db3XJMAZ"],
+["06-11","2:00","Keyboard Mini-Festival: harpsichord","Francesco Corti (harpsichord)","First Lutheran Church of Boston","early","$25, all three $60","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db3YvMAJ"],
+["06-11","5:00","The Harmonious Joy of Musical Friends: German songs for voice and viols","Hathor Consort, Dorothee Mields (soprano)","Emmanuel Church","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Daw2nMAB"],
+["06-11","8:00","The Lion and the Eagle: England and Spain","Stile Antico","Emmanuel Church","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Daw4PMAR"],
+["06-11","10:30 pm","Mystics, Monsters, and Miracles","AGAVE, Reginald Mobley (countertenor), Cecilia Duarte (mezzo-soprano)","Emmanuel Church","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Daw61MAB"],
+["06-12","4:00","Leopold I: Dragon and Diva","ACRONYM","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db2zRMAR"],
+["06-12","8:00","Chamber opera: Lampe’s The Dragon of Wantley","Boston Early Music Festival, Paul O’Dette and Stephen Stubbs (musical directors)","Jordan Hall","early","$25–$145","https://bemf.org/2027-festival/festival-operas/chamber-opera/"],
+["06-12","10:30 pm","The Three Sopranos: earthly delights for angelic voices","Amanda Forsythe, Dorothee Mields, Cecilia Duarte, BEMF Continuo Ensemble","Jordan Hall","early","$25","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db32fMAB"],
+["06-13","12:30","Let the Dragons Dance: Marais, Purcell and Eccles","Stefan Temmingh (recorder), Dorothee Mields (soprano) and friends","Jordan Hall","early","$25–$64","https://bemf.my.salesforce-sites.com/ticket/#/instances/a0FUm00000Db34HMAR"],
+]);
+
+presenter("Boston Classical Guitar Society", "https://bostonguitar.org/events/category/international-concert-series/", [
+["03-13","7:30","Guitar recital","Alexandra Whittingham","First Lutheran Church of Boston","recital","From $39","https://bostonguitar.org/events/alexandra-whittingham/"],
+["05-01","7:30","Guitar recital, season finale","David Russell","First Lutheran Church of Boston","recital","From $39","https://bostonguitar.org/events/david-russell-2/"],
+]);
+
+presenter("Sarasa Chamber Music Ensemble", "https://www.sarasamusic.org/202627-concerts", [
+["01-09","7:00","Le Caffé: Bernier, Telemann, J.S. and W.F. Bach, Mara","Sarasa, Mara Riley (soprano)","Friends Meeting House, Cambridge","early","$26, students $10","https://www.simpletix.com/e/le-caffe-tickets-277793"],
+["01-10","3:30","Le Caffé: Bernier, Telemann, J.S. and W.F. Bach, Mara","Sarasa, Mara Riley (soprano)","Follen Church, Lexington","early","$26, students $10","https://www.simpletix.com/e/le-caffe-tickets-277793"],
+["03-06","7:00","La Caccia: Mozart’s Hunt Quartet and Horn Quintet, Schubert’s Auf dem Strom","Sarasa, Charles Blandy (tenor), Anneke Scott (natural horn)","Friends Meeting House, Cambridge","chamber","$26, students $10","https://www.simpletix.com/e/la-caccia-the-hunt-tickets-277794"],
+["03-07","3:30","La Caccia: Mozart’s Hunt Quartet and Horn Quintet, Schubert’s Auf dem Strom","Sarasa, Charles Blandy (tenor), Anneke Scott (natural horn)","Follen Church, Lexington","chamber","$26, students $10","https://www.simpletix.com/e/la-caccia-the-hunt-tickets-277794"],
+["05-08","7:00","Breaking Free: Beethoven, Weill, Mahler, Ethel Smyth","Sarasa, Ute Gfrerer (soprano)","Friends Meeting House, Cambridge","chamber","$26, students $10","https://www.simpletix.com/e/breaking-free-tickets-277797"],
+["05-09","3:30","Breaking Free: Beethoven, Weill, Mahler, Ethel Smyth","Sarasa, Ute Gfrerer (soprano)","Follen Church, Lexington","chamber","$26, students $10","https://www.simpletix.com/e/breaking-free-tickets-277797"],
+]);
+
+presenter("Boston Artists Ensemble", "https://bostonartistsensemble.org/about-us/2026-2027-season/", [
+["01-10","3:00","Mozart’s Hunt Quartet and G minor Quintet","Boston Artists Ensemble","St. Paul’s Church, Brookline","chamber","$35, students $15","https://bostonartistsensemble.org/bae_concerts/sunday-january-10-mozart-mozart/"],
+["02-28","3:00","Dvořák and Mendelssohn quartets","Boston Artists Ensemble","St. Paul’s Church, Brookline","chamber","$35, students $15","https://bostonartistsensemble.org/bae_concerts/sunday-february-28-dvorak-mendelssohn/"],
+["04-11","3:00","Schubert’s Trout Quintet","Boston Artists Ensemble, Benjamin Hochman (piano)","St. Paul’s Church, Brookline","chamber","$35, students $15","https://bostonartistsensemble.org/bae_concerts/sunday-april-11-schumann-brahms-schubert/"],
+]);
+
+presenter("Longy School of Music of Bard College", "https://longy.edu/calendar/", [
+["01-15","7:00","From Shadow to Spotlight: Clara Schumann, Antheil, Satie, Cage, Schubert","Pedja Mužijević (piano)","Pickman Hall, Longy, Cambridge","recital","Free, register ahead","https://longy.edu/calendar/pedja-muzijevic-from-shadow-to-spotlight/"],
+["01-30","7:00","New Gallery Concert Series: In Place","New Gallery Concert Series, with textile artist Annie Cardinaux","Pickman Hall, Longy, Cambridge","chamber","","https://longy.edu/calendar/new-gal-in-place/"],
+["02-08","7:00","Other Transcendentalists: Ives, Beglarian, Sanford, Epstein, Ruehr","Donald Berman (piano)","Pickman Hall, Longy, Cambridge","recital","Free, register ahead","https://longy.edu/calendar/donald-berman-transcendentalism/"],
+["02-11","7:00","Ray of Light: pop hits reworked as acoustic jazz","Matt Savage and band of Longy faculty","Pickman Hall, Longy, Cambridge","jazz","Free, register ahead","https://longy.edu/calendar/matt-savage-ray-of-light/"],
+["02-22","7:00","Tactile Transmissions","Niloufar Nourbakhsh and Ensemble Decipher","Pickman Hall, Longy, Cambridge","chamber","Free, register ahead","https://longy.edu/calendar/niloufar-nourbakhsh-decipher-ensemble/"],
+["02-28","3:00","Doubles","Collage New Music","Pickman Hall, Longy, Cambridge","chamber","","https://longy.edu/calendar/collage-new-music-doubles/"],
+["03-03","7:00","Music by women, for International Women’s Month","Vanessa Mulvey and Na’ama Lion","Pickman Hall, Longy, Cambridge","chamber","Free, register ahead","https://longy.edu/calendar/main-stage-vanessa-mulvey-naama-lion-faculty-artist-recital/"],
+["03-05","7:00","La Voce Totale: arias, duets and trios","Longy Vocal Studies Department, Orchestra I.S.","Pickman Hall, Longy, Cambridge","voice","Free, register ahead","https://longy.edu/calendar/la-voce-totale-2027/"],
+["03-09 03-10","7:30","Cantigas: Songs of Mystic Spain","Boston Camerata","Pickman Hall, Longy, Cambridge","early","","https://longy.edu/calendar/boston-camerata-cantigas-1/"],
+["03-19","7:00","On the Brink: songs from fin-de-siècle Vienna (Wolf, Webern, Mahler)","Cailin Marcel Manson","Pickman Hall, Longy, Cambridge","voice","Free, register ahead","https://longy.edu/calendar/cailin-marcel-manson-on-the-brink/"],
+["03-24","7:00","The Glass Age","Divergent Trio: Corrine Byrne (soprano), Ralph Farris (viola), Donald Berman (piano)","Pickman Hall, Longy, Cambridge","chamber","Free, register ahead","https://longy.edu/calendar/ralph-farris-divergent-trio/"],
+["04-02","7:00","Gessner-Schocken Concert Series","inn.wien","Pickman Hall, Longy, Cambridge","chamber","Free, register ahead","https://longy.edu/calendar/gessner-schocken-inn-wien/"],
+["04-10","7:00","New Gallery Concert Series: In Honor","New Gallery Concert Series, with visual artist Katherine Desjardins","Pickman Hall, Longy, Cambridge","chamber","","https://longy.edu/calendar/newgal-in-honor/"],
+["04-13","7:00","Bach: the six English Suites in one evening","Andrius Zlabys (piano)","Pickman Hall, Longy, Cambridge","recital","Free, register ahead","https://longy.edu/calendar/andrius-zlabys-bach-english-suites/"],
+["04-25","3:00","Triple Duo: Carter, Schuller and more","Collage New Music, David Hoose","Pickman Hall, Longy, Cambridge","chamber","","https://longy.edu/calendar/collage-triple-duo/"],
+["04-30 05-01","7:00","Spring opera: The House Always Wins (Barber, Barab, Purcell triple bill)","Longy School of Music","Pickman Hall, Longy, Cambridge","voice","Free, register ahead","https://longy.edu/calendar/spring-production-2027-fri/"],
+["05-08","7:00","Vox Exchange: music for women’s voices","Longy Vox Exchange Ensemble, members of Lorelei Ensemble, Beth Willer (conductor)","Pickman Hall, Longy, Cambridge","voice","Free, register ahead","https://longy.edu/calendar/vox-exchange-2027/"],
+]);
+
+presenter("Charles River Wind Ensemble", "https://www.crwe.org/2026-2027season", [
+["01-24","3:00","Stories in Song: Bernstein, Hailstork, Márquez","Charles River Wind Ensemble","300 Hammond Pond Parkway Auditorium, Chestnut Hill","orchestra","Free",""],
+["04-04","3:00","Shakespearean Tales","Charles River Wind Ensemble","300 Hammond Pond Parkway Auditorium, Chestnut Hill","orchestra","Free",""],
+["06-06","3:00","What Lies Beneath…","Charles River Wind Ensemble","300 Hammond Pond Parkway Auditorium, Chestnut Hill","orchestra","Free",""],
+]);
