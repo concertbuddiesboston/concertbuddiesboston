@@ -14,6 +14,7 @@ const VENUES = {
   "War Memorial Hall, Newton City Hall": { at: [42.3374, -71.2089], hood: "Beyond Boston" },
   "Second Church in Newton": { at: [42.3473, -71.2261], hood: "Beyond Boston" },
   "First Baptist Church, Newton Centre": { at: [42.3301, -71.1963], hood: "Beyond Boston", t: "Newton Centre (Green D), 5 min walk" },
+  "Church of the Covenant": { at: [42.3522, -71.0740], hood: "Back Bay", t: "Arlington (Green), 3 min walk" },
   
   // Fenway and the Symphony area
   "Symphony Hall": { at: [42.3429, -71.0857], hood: "Fenway", t: "Symphony (Green E), Mass Ave (Orange)" },
