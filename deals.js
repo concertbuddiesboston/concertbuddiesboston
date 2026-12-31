@@ -4,13 +4,6 @@
 // Card to Culture: a statewide program where EBT, WIC and ConnectorCare cardholders
 // show their card for free or cheap tickets. Many presenters below take part.
 const DEALS = [
-["Pro Arte Chamber Orchestra of Boston", "Students $15 with ID, seniors 65+ $5 off, and children 14 and under free.", "https://app.arts-people.com/index.php?ticketing=paco"],
-["Boston Early Music Festival", "Free tickets for EBT, WIC and ConnectorCare cardholders to any Boston or Cambridge performance (up to 2, reserve by email within two weeks of the show); students and seniors $5 off season concerts.", "https://bemf.org/festival-tickets/"],
-["Sarasa Chamber Music Ensemble", "Students and anyone under 35 pay $10, under-18s are free, seniors pay less, and EBT, WIC and ConnectorCare cardholders pay $5.", "https://www.sarasamusic.org/concerts"],
-["Boston Artists Ensemble", "Students under 25 pay $15 (adults $35, seniors $30).", "https://bostonartistsensemble.org/buy-brookline-tickets/"],
-["Foundation for Chinese Performing Arts", "A limited number of free tickets for students 14 and up, requested online with a student ID.", "http://www.chineseperformingarts.net/specials/20270116/index.html"],
-["Longy School of Music of Bard College", "Longy’s own concerts are free; register ahead online.", "https://longy.edu/calendar/"],
-["Charles River Wind Ensemble", "Every concert is free, with free parking.", "https://www.crwe.org/"],
 ["Boston Symphony Orchestra","$30 tickets if you are under 40 with code under40 (two per concert; this season it only covers the January Tchaikovsky concerts). A $35 student pass gets you tickets from $5. $15 rush seats at the box office (one each) for Thursday evening and Friday and Sunday afternoon concerts. Card to Culture tickets are $10 ($5 under 18, up to eight a season). Health care workers can buy a $35 pass with tickets from $5, and teachers’ union (MTA) members, service members and veterans get 30% off.","https://www.bso.org/special-ticket-opportunities"],
 ["Vivo Performing Arts","If you are 18 to 35, 35 Under tickets cost $40 including fees, two per show, bought in the Vivo app by noon the business day before. Students can get $20 cash rush tickets on the day (two per ID) and lower prices on some shows. EBT and WIC cardholders can buy up to four $20 tickets at least two business days ahead. Neighborhood Arts shows are free.","https://www.vivoperformingarts.org/live-performances/ticket-information/"],
 ["Handel and Haydn Society","$20 tickets for children 17 and under, $20 advance student tickets (ages 18–30), an $8 student rush 90 minutes before, a $25 season pass for full-time students, and $5 seats for EBT, WIC and ConnectorCare cardholders (up to four). If you are 21–40, H² membership is $120 for three Friday concerts and 20% off the rest. The Brandenburgs, Beethoven’s Fifth and Elijah are left out of the student, child and card offers.","https://handelandhaydn.org/concerts-tickets/student-tickets/"],
@@ -29,7 +22,14 @@ const DEALS = [
 ["Castle of our Skins","Every season event is free for EBT, WIC and ConnectorCare cardholders: pick the Card to Culture ticket and show your card at the door.","https://www.castleskins.org/upcoming-events"],
 ["Lydian String Quartet","At the Goethe-Institut series: $30 general, $20 seniors, $10 students.","https://www.lydianquartet.com/#schedule-section"],
 ["King’s Chapel","Sunday concerts are $15 for students and seniors in advance ($20 at the door), and children 8–17 get in free. Tuesday recitals ask a $5 suggested donation.","https://www.kings-chapel.org/music/concert-series"],
-// blo.org could not be read automatically; this comes from older BLO pages. Check before relying on it.
 ["Boston Lyric Opera","$25 advance student tickets (two per opera), $20 student rush 90 minutes before, and $10 tickets for EBT (code BLOEBT) and WIC (code BLOWIC) cardholders. From older pages, so check before you go.","https://blo.org/discounts/"],
 ["Global Arts Live","Half price for EBT, WIC and ConnectorCare cardholders with code CCP (up to 6 tickets per concert, at least 2 business days ahead). Buy 4, 6 or 8 concerts to save 10, 15 or 20%, and the free Global Rush text list sends last-minute discounts. No student or senior discount is listed.","https://www.globalartslive.org/content/discounts"],
+["Winsor Music", "Free tickets for EBT, WIC and ConnectorCare cardholders through Card to Culture; email managing@winsormusic.org to ask.", "https://www.winsormusic.org"],
+["Pro Arte Chamber Orchestra of Boston", "Students $15 with ID, seniors 65+ $5 off, and children 14 and under free.", "https://app.arts-people.com/index.php?ticketing=paco"],
+["Boston Early Music Festival", "Free tickets for EBT, WIC and ConnectorCare cardholders to any Boston or Cambridge performance (up to 2, reserve by email within two weeks of the show); students and seniors $5 off season concerts.", "https://bemf.org/festival-tickets/"],
+["Sarasa Chamber Music Ensemble", "Students and anyone under 35 pay $10, under-18s are free, seniors pay less, and EBT, WIC and ConnectorCare cardholders pay $5.", "https://www.sarasamusic.org/concerts"],
+["Boston Artists Ensemble", "Students under 25 pay $15 (adults $35, seniors $30).", "https://bostonartistsensemble.org/buy-brookline-tickets/"],
+["Foundation for Chinese Performing Arts", "A limited number of free tickets for students 14 and up, requested online with a student ID.", "http://www.chineseperformingarts.net/specials/20270116/index.html"],
+["Longy School of Music of Bard College", "Longy’s own concerts are free; register ahead online.", "https://longy.edu/calendar/"],
+["Charles River Wind Ensemble", "Every concert is free, with free parking.", "https://www.crwe.org/"],
 ];
