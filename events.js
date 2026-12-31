@@ -238,7 +238,7 @@ presenter("Boston Chamber Music Society", "https://bostonchambermusic.org/season
 presenter("Cantata Singers", "https://www.cantatasingers.org/season", [
 ["02-28","4:00","Fauré Requiem","Cantata Singers","Church of the Advent","voice","","https://www.cantatasingers.org/faure-requiem"],
 ["03-21","3:00","Chamber series: an afternoon of British song","Cantata Singers","Follen Church, Lexington","voice","","https://www.cantatasingers.org/chamberseries/spring-27"],
-["05-02","3:00","Haydn’s The Creation","Cantata Singers","Holy Name Parish, West Roxbury","voice","","https://www.cantatasingers.org/haydn-creation"]
+["05-02","3:00","Haydn’s The Creation","Cantata Singers, Arpeggione Ensemble","Holy Name Parish, West Roxbury","voice","","https://www.cantatasingers.org/haydn-creation"]
 ]);
 
 presenter("A Far Cry", "https://afarcry.org/all-concerts", [
