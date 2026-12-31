@@ -498,3 +498,12 @@ presenter("Charles River Wind Ensemble", "https://www.crwe.org/2026-2027season",
 ["04-04","3:00","Shakespearean Tales","Charles River Wind Ensemble","300 Hammond Pond Parkway Auditorium, Chestnut Hill","orchestra","Free",""],
 ["06-06","3:00","What Lies Beneath…","Charles River Wind Ensemble","300 Hammond Pond Parkway Auditorium, Chestnut Hill","orchestra","Free",""],
 ]);
+
+presenter("Winsor Music", "https://www.winsormusic.org/concerts", [
+["04-04","4:00","Lineage","Winsor Music, Gabriela Diaz, Katherine Winterstein (violins), Caitlin Lynch (viola), Hannah Collins (cello), Rane Moore (clarinet), Kareem Roustom (oud)","First Church Cambridge","chamber","","https://www.winsormusic.org/concerts/2027/4/4/lineage"],
+]);
+
+presenter("Mistral Music", "https://mistralmusic.org", [
+["02-14","4:00","SWOON: The Serenade Effect","Mistral Music, Sarita Kwok, Sammy Andonian (violins), Danny Kim, Stephanie Fong (violas), Raman Ramakrishnan (cello), Tom van Dyck (bass)","St. Paul’s Church, Brookline","chamber","$35","https://mistralmusic.org/event/swoon-the-serenade-effect-brookline/"],
+["04-04","5:00","Heaven & Earth","Mistral Music, Julie Scolnik (flute), Kara Dugan (mezzo-soprano), Charles Overton (harp), Lucia Lin, Sarita Kwok (violins), Stephanie Fong (viola), Raman Ramakrishnan (cello)","St. Paul’s Church, Brookline","chamber","$35","https://mistralmusic.org/event/heaven-earth-brookline/"],
+]);
