@@ -507,3 +507,14 @@ presenter("Mistral Music", "https://mistralmusic.org", [
 ["02-14","4:00","SWOON: The Serenade Effect","Mistral Music, Sarita Kwok, Sammy Andonian (violins), Danny Kim, Stephanie Fong (violas), Raman Ramakrishnan (cello), Tom van Dyck (bass)","St. Paul’s Church, Brookline","chamber","$35","https://mistralmusic.org/event/swoon-the-serenade-effect-brookline/"],
 ["04-04","5:00","Heaven & Earth","Mistral Music, Julie Scolnik (flute), Kara Dugan (mezzo-soprano), Charles Overton (harp), Lucia Lin, Sarita Kwok (violins), Stephanie Fong (viola), Raman Ramakrishnan (cello)","St. Paul’s Church, Brookline","chamber","$35","https://mistralmusic.org/event/heaven-earth-brookline/"],
 ]);
+
+presenter("Apollo Ensemble of Boston", "https://apolloensembleofboston.com/events/", [
+["04-25","4:30","Fate Now Conquers: Simon, Haydn, Beethoven’s Eighth","Apollo Ensemble of Boston, Elias Miller (conductor), Jonah Ellsworth (cello)","St. John’s Church, Jamaica Plain","orchestra","Pay what you can","https://apolloensembleofboston.com/fate-now-conquers/"],
+["05-08","7:30","Tragedy and Triumph: Mendelssohn Violin Concerto, Schumann’s Second","Apollo Ensemble of Boston, Elias Miller (conductor), Amaryn Olmeda (violin)","St. John’s Church, Jamaica Plain","orchestra","Pay what you can","https://apolloensembleofboston.com/tragedy-and-triumph/"],
+["05-22","7:30","Legends: Brahms Double Concerto, Firebird","Apollo Ensemble of Boston, Elias Miller (conductor), Keila Wakao (violin), Leland Ko (cello)","First Church Cambridge","orchestra","Pay what you can","https://apolloensembleofboston.com/legends/"],
+]);
+
+presenter("Horizon Ensemble", "https://www.horizonensemble.org/upcoming-concerts", [
+["02-27","7:30","Tides of Fate: Tchaikovsky’s Fourth","Horizon Ensemble","Church of the Covenant","orchestra","","https://www.horizonensemble.org/upcoming-concerts/event-five-fknp5-ych4h-xshde-zg248-zdh8k-l3s6a"],
+["04-10","7:30","Our Melodies: Grieg, Bacewicz Piano Concerto","Horizon Ensemble, Elsie Bae Han (viola), Stephen Tian-You Ai (piano)","Church of the Covenant","orchestra","","https://www.horizonensemble.org/upcoming-concerts/event-five-fknp5-ych4h-xshde-zg248-zdh8k-l3s6a-gd4et"],
+]);
